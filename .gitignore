@@ -1,0 +1,5 @@
+backups/*.sql
+backups/*.tar.gz
+backups/*.log
+*.swp
+.DS_Store
